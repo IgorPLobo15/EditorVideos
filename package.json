@@ -1,0 +1,20 @@
+{
+  "name": "editor-videos",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Fluxo local e reutilizavel de edicao de videos com FFmpeg, Whisper e HyperFrames.",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "setup": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/setup.ps1",
+    "doctor": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/doctor.ps1",
+    "new": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/new-video.ps1",
+    "hyperframes:doctor": "hyperframes doctor",
+    "hyperframes:update": "hyperframes update --check --json"
+  },
+  "devDependencies": {
+    "hyperframes": "0.9.99"
+  }
+}
+

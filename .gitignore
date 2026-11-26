@@ -1,0 +1,56 @@
+# Dependencias e ambientes locais
+node_modules/
+.venv/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+
+# Skills e cache instalados pelo HyperFrames
+.agents/skills/
+.claude/skills/
+.hyperframes/
+.cache/
+
+# Videos e audios brutos ou renderizados
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.webm
+*.m4v
+*.mpg
+*.mpeg
+*.wmv
+*.flv
+*.mp3
+*.wav
+*.m4a
+*.aac
+*.flac
+*.ogg
+
+# Artefatos gerados pela transcricao e edicao
+output/
+outputs/
+renders/
+work/
+raw/
+input/
+media/
+temp/
+tmp/
+transcripts/
+*.srt
+*.vtt
+*.ass
+*.words.json
+*.transcript.json
+render.log
+
+# Sistema e editores
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
