@@ -76,4 +76,3 @@ As versoes estao fixadas em `package.json` e `requirements.txt`. Antes de atuali
 npm run hyperframes:update
 ```
 
-
