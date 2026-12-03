@@ -29,6 +29,10 @@ Entregar videos dinamicos, limpos e profissionais usando FFmpeg, Whisper e Hyper
 - Efeitos sonoros: discretos e sincronizados com eventos visuais relevantes.
 - Cortes: ritmo agil, mas sem deixar a fala artificial.
 
+## Excecao para o video de teste do HyperFrames
+
+Somente no video curto de teste criado do zero para validar o HyperFrames, coloque a legenda no rodape, centralizada horizontalmente e dentro da margem segura. Sincronize a legenda palavra por palavra e destaque a palavra falada, mantendo as demais legiveis. Esta excecao substitui a posicao central do item 7 apenas nesse teste. Nos demais videos, inclusive nos tutoriais reais, mantenha o padrao visual acima.
+
 ## Dados e versionamento
 
 Nunca adicionar ao Git videos brutos, renders, audios, transcricoes geradas, modelos de IA, caches ou credenciais. Versionar somente codigo, configuracoes, templates e documentacao.
